@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SmartPrice AI — dark navy theme with purple/blue gradients (per design refs) */
+body {
+  @apply bg-base-900 text-ink antialiased;
+  background-image:
+    radial-gradient(1200px 500px at 80% -10%, rgba(124, 58, 237, 0.18), transparent 60%),
+    radial-gradient(900px 420px at -10% 110%, rgba(59, 130, 246, 0.15), transparent 55%);
+}
+
+@layer components {
+  .card { @apply bg-base-700 border border-white/10 rounded-2xl p-5 transition-colors hover:border-white/20; }
+  .btn-grad { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2.5 font-semibold text-white bg-grad shadow-lg shadow-indigo-500/30 transition hover:-translate-y-0.5; }
+  .btn-ghost { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2.5 font-semibold text-ink bg-accent/10 border border-white/20 transition hover:bg-accent/20; }
+  .field-label { @apply flex justify-between text-xs font-semibold text-ink-muted mb-1.5; }
+  .input { @apply w-full bg-base-900/80 border border-white/20 rounded-[10px] px-3 py-2 text-sm outline-none focus:border-accent transition; }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold; }
+}
