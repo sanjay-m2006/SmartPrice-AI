@@ -1,0 +1,72 @@
+{
+  "model_name": "logistic_regression",
+  "best_params": {
+    "classifier__C": 10
+  },
+  "features": [
+    "ram_gb",
+    "storage_gb",
+    "battery_mah",
+    "primary_camera_mp",
+    "selfie_camera_mp",
+    "processor_tier",
+    "brightness_nits",
+    "charging_watts",
+    "refresh_rate_hz",
+    "display_type",
+    "network_type",
+    "dual_sim",
+    "chipset_maker"
+  ],
+  "class_labels": [
+    "Below ₹10,000",
+    "₹10,000–₹19,999",
+    "₹20,000–₹34,999",
+    "₹35,000–₹49,999",
+    "₹50,000–₹79,999",
+    "₹80,000 and above"
+  ],
+  "price_bands": [
+    {
+      "class_id": 0,
+      "lo": 0,
+      "hi": 9999
+    },
+    {
+      "class_id": 1,
+      "lo": 10000,
+      "hi": 19999
+    },
+    {
+      "class_id": 2,
+      "lo": 20000,
+      "hi": 34999
+    },
+    {
+      "class_id": 3,
+      "lo": 35000,
+      "hi": 49999
+    },
+    {
+      "class_id": 4,
+      "lo": 50000,
+      "hi": 79999
+    },
+    {
+      "class_id": 5,
+      "lo": 80000,
+      "hi": 1000000000
+    }
+  ],
+  "dataset": {
+    "rows": 216,
+    "phone_models": 110,
+    "brands": 16,
+    "price_date": "2026-11-15",
+    "source": "curated_public_listings",
+    "train_rows": 158,
+    "test_rows": 58,
+    "group_split": "GroupShuffleSplit by phone model (test_size=0.25, seed=42)"
+  },
+  "trained_at": "2026-11-21T14:26:59.344873"
+}

@@ -1,0 +1,217 @@
+brand,model_name,variant_name,ram_gb,storage_gb,battery_mah,primary_camera_mp,selfie_camera_mp,processor_name,processor_tier,display_type,network_type,dual_sim,brightness_nits,charging_watts,refresh_rate_hz,price_inr,price_date,source_name,price_category
+Redmi,13C,Redmi 13C (4GB/128GB),4,128,5000,50,5,Helio G85,2,IPS LCD,4G,Yes,600,18,90,7699,2026-11-15,curated_public_listings,0
+Redmi,13C,Redmi 13C (6GB/128GB),6,128,5000,50,5,Helio G85,2,IPS LCD,4G,Yes,600,18,90,8499,2026-11-15,curated_public_listings,0
+Realme,C61,Realme C61 (4GB/64GB),4,64,5000,50,8,Unisoc T612,1,IPS LCD,4G,Yes,625,10,90,6499,2026-11-15,curated_public_listings,0
+Realme,C61,Realme C61 (6GB/128GB),6,128,5000,50,8,Unisoc T612,1,IPS LCD,4G,Yes,625,10,90,7999,2026-11-15,curated_public_listings,0
+Realme,C65,Realme C65 (4GB/128GB),4,128,5000,50,8,Helio G85,2,IPS LCD,4G,Yes,625,18,90,7999,2026-11-15,curated_public_listings,0
+Realme,C65,Realme C65 (6GB/128GB),6,128,5000,50,8,Helio G85,2,IPS LCD,4G,Yes,625,18,90,8999,2026-11-15,curated_public_listings,0
+Motorola,G34 5G,Motorola G34 5G (4GB/128GB),4,128,5000,50,16,Snapdragon 695,3,IPS LCD,5G,Yes,700,18,120,9499,2026-11-15,curated_public_listings,0
+Motorola,G34 5G,Motorola G34 5G (8GB/128GB),8,128,5000,50,16,Snapdragon 695,3,IPS LCD,5G,Yes,700,18,120,10499,2026-11-15,curated_public_listings,1
+Motorola,G35 5G,Motorola G35 5G (4GB/128GB),4,128,5000,50,16,Unisoc T760,2,IPS LCD,5G,Yes,1000,18,120,9999,2026-11-15,curated_public_listings,0
+Motorola,G35 5G,Motorola G35 5G (8GB/128GB),8,128,5000,50,16,Unisoc T760,2,IPS LCD,5G,Yes,1000,18,120,10999,2026-11-15,curated_public_listings,1
+Motorola,G45 5G,Motorola G45 5G (4GB/128GB),4,128,5000,50,16,Snapdragon 6s Gen 3,2,IPS LCD,5G,Yes,1000,18,120,10499,2026-11-15,curated_public_listings,1
+Motorola,G45 5G,Motorola G45 5G (8GB/128GB),8,128,5000,50,16,Snapdragon 6s Gen 3,2,IPS LCD,5G,Yes,1000,18,120,11499,2026-11-15,curated_public_listings,1
+Xiaomi,Redmi A4 5G,Xiaomi Redmi A4 5G (4GB/128GB),4,128,5160,50,5,Snapdragon 4s Gen 2,2,IPS LCD,5G,Yes,600,18,120,8499,2026-11-15,curated_public_listings,0
+Poco,M6 Pro 5G,Poco M6 Pro 5G (6GB/128GB),6,128,5000,50,8,Snapdragon 4 Gen 2,2,IPS LCD,5G,Yes,550,18,90,10499,2026-11-15,curated_public_listings,1
+Poco,M6 Pro 5G,Poco M6 Pro 5G (8GB/256GB),8,256,5000,50,8,Snapdragon 4 Gen 2,2,IPS LCD,5G,Yes,550,18,90,11999,2026-11-15,curated_public_listings,1
+Samsung,Galaxy A15 5G,Samsung Galaxy A15 5G (4GB/128GB),4,128,5000,50,13,Dimensity 6100+,2,AMOLED,5G,Yes,800,25,90,12999,2026-11-15,curated_public_listings,1
+Samsung,Galaxy A15 5G,Samsung Galaxy A15 5G (8GB/128GB),8,128,5000,50,13,Dimensity 6100+,2,AMOLED,5G,Yes,800,25,90,13999,2026-11-15,curated_public_listings,1
+Samsung,Galaxy A16 5G,Samsung Galaxy A16 5G (4GB/128GB),4,128,5000,50,13,Exynos 1330,2,AMOLED,5G,Yes,800,25,90,12499,2026-11-15,curated_public_listings,1
+Samsung,Galaxy A16 5G,Samsung Galaxy A16 5G (8GB/128GB),8,128,5000,50,13,Exynos 1330,2,AMOLED,5G,Yes,800,25,90,13499,2026-11-15,curated_public_listings,1
+Samsung,Galaxy M15 5G,Samsung Galaxy M15 5G (4GB/128GB),4,128,6000,50,13,Dimensity 6100+,2,AMOLED,5G,Yes,800,25,90,11499,2026-11-15,curated_public_listings,1
+Samsung,Galaxy M15 5G,Samsung Galaxy M15 5G (6GB/128GB),6,128,6000,50,13,Dimensity 6100+,2,AMOLED,5G,Yes,800,25,90,12499,2026-11-15,curated_public_listings,1
+Samsung,Galaxy M35 5G,Samsung Galaxy M35 5G (6GB/128GB),6,128,6000,50,13,Exynos 1380,3,AMOLED,5G,Yes,1000,25,120,14999,2026-11-15,curated_public_listings,1
+Samsung,Galaxy M35 5G,Samsung Galaxy M35 5G (8GB/128GB),8,128,6000,50,13,Exynos 1380,3,AMOLED,5G,Yes,1000,25,120,16499,2026-11-15,curated_public_listings,1
+Infinix,Note 40,Infinix Note 40 (8GB/256GB),8,256,5000,108,32,Helio G99 Ultimate,3,AMOLED,4G,Yes,1300,45,120,11999,2026-11-15,curated_public_listings,1
+Vivo,T3x 5G,Vivo T3x 5G (4GB/128GB),4,128,6000,50,8,Snapdragon 6 Gen 1,3,IPS LCD,5G,Yes,1000,44,120,12499,2026-11-15,curated_public_listings,1
+Vivo,T3x 5G,Vivo T3x 5G (6GB/128GB),6,128,6000,50,8,Snapdragon 6 Gen 1,3,IPS LCD,5G,Yes,1000,44,120,13499,2026-11-15,curated_public_listings,1
+Vivo,T3 5G,Vivo T3 5G (4GB/128GB),4,128,5000,50,16,Dimensity 7200,4,AMOLED,5G,Yes,1800,44,120,14999,2026-11-15,curated_public_listings,1
+Vivo,T3 5G,Vivo T3 5G (8GB/128GB),8,128,5000,50,16,Dimensity 7200,4,AMOLED,5G,Yes,1800,44,120,16499,2026-11-15,curated_public_listings,1
+iQOO,Z9x,iQOO Z9x (4GB/128GB),4,128,6000,50,8,Snapdragon 6 Gen 1,3,IPS LCD,5G,Yes,1000,44,120,11499,2026-11-15,curated_public_listings,1
+iQOO,Z9x,iQOO Z9x (8GB/128GB),8,128,6000,50,8,Snapdragon 6 Gen 1,3,IPS LCD,5G,Yes,1000,44,120,12999,2026-11-15,curated_public_listings,1
+iQOO,Z9 5G,iQOO Z9 5G (8GB/128GB),8,128,5000,50,16,Dimensity 7200,4,AMOLED,5G,Yes,1800,44,120,16499,2026-11-15,curated_public_listings,1
+iQOO,Z9 5G,iQOO Z9 5G (8GB/256GB),8,256,5000,50,16,Dimensity 7200,4,AMOLED,5G,Yes,1800,44,120,17999,2026-11-15,curated_public_listings,1
+Poco,M7 Pro 5G,Poco M7 Pro 5G (6GB/128GB),6,128,5110,50,20,Dimensity 7025 Ultra,3,AMOLED,5G,Yes,2100,45,120,13499,2026-11-15,curated_public_listings,1
+Poco,M7 Pro 5G,Poco M7 Pro 5G (8GB/256GB),8,256,5110,50,20,Dimensity 7025 Ultra,3,AMOLED,5G,Yes,2100,45,120,14999,2026-11-15,curated_public_listings,1
+Redmi,Note 13 4G,Redmi Note 13 4G (6GB/128GB),6,128,5000,108,16,Helio G99 Ultra,3,AMOLED,4G,Yes,1300,33,120,12499,2026-11-15,curated_public_listings,1
+Redmi,Note 13 4G,Redmi Note 13 4G (8GB/256GB),8,256,5000,108,16,Helio G99 Ultra,3,AMOLED,4G,Yes,1300,33,120,14499,2026-11-15,curated_public_listings,1
+Redmi,Note 13 5G,Redmi Note 13 5G (6GB/128GB),6,128,5000,108,16,Dimensity 6100+,2,AMOLED,5G,Yes,1000,33,120,13499,2026-11-15,curated_public_listings,1
+Redmi,Note 13 5G,Redmi Note 13 5G (12GB/256GB),12,256,5000,108,16,Dimensity 6100+,2,AMOLED,5G,Yes,1000,33,120,15999,2026-11-15,curated_public_listings,1
+Realme,12+ 5G,Realme 12+ 5G (8GB/256GB),8,256,5000,50,16,Dimensity 7050,4,AMOLED,5G,Yes,2000,67,120,15999,2026-11-15,curated_public_listings,1
+Realme,12+ 5G,Realme 12+ 5G (12GB/256GB),12,256,5000,50,16,Dimensity 7050,4,AMOLED,5G,Yes,2000,67,120,17499,2026-11-15,curated_public_listings,1
+Nothing,CMF Phone 1,Nothing CMF Phone 1 (6GB/128GB),6,128,5000,50,16,Dimensity 7300,4,AMOLED,5G,Yes,2000,33,120,13999,2026-11-15,curated_public_listings,1
+Nothing,CMF Phone 1,Nothing CMF Phone 1 (8GB/128GB),8,128,5000,50,16,Dimensity 7300,4,AMOLED,5G,Yes,2000,33,120,14999,2026-11-15,curated_public_listings,1
+Nothing,CMF Phone 2 Pro,Nothing CMF Phone 2 Pro (8GB/128GB),8,128,5000,50,16,Dimensity 7300 Pro,4,AMOLED,5G,Yes,3000,33,120,15999,2026-11-15,curated_public_listings,1
+Nothing,CMF Phone 2 Pro,Nothing CMF Phone 2 Pro (8GB/256GB),8,256,5000,50,16,Dimensity 7300 Pro,4,AMOLED,5G,Yes,3000,33,120,17499,2026-11-15,curated_public_listings,1
+Redmi,Note 14 5G,Redmi Note 14 5G (6GB/128GB),6,128,5110,108,20,Dimensity 7025 Ultra,3,AMOLED,5G,Yes,1200,45,120,14499,2026-11-15,curated_public_listings,1
+Redmi,Note 14 5G,Redmi Note 14 5G (8GB/256GB),8,256,5110,108,20,Dimensity 7025 Ultra,3,AMOLED,5G,Yes,1200,45,120,16499,2026-11-15,curated_public_listings,1
+Motorola,G85 5G,Motorola G85 5G (8GB/128GB),8,128,5000,50,32,Snapdragon 6s Gen 3,2,OLED,5G,Yes,1600,30,120,14999,2026-11-15,curated_public_listings,1
+Motorola,G85 5G,Motorola G85 5G (12GB/256GB),12,256,5000,50,32,Snapdragon 6s Gen 3,2,OLED,5G,Yes,1600,30,120,17499,2026-11-15,curated_public_listings,1
+Realme,Narzo 70 Turbo,Realme Narzo 70 Turbo (6GB/128GB),6,128,5000,50,16,Dimensity 7050,4,AMOLED,5G,Yes,2000,45,120,14499,2026-11-15,curated_public_listings,1
+Realme,Narzo 70 Turbo,Realme Narzo 70 Turbo (8GB/256GB),8,256,5000,50,16,Dimensity 7050,4,AMOLED,5G,Yes,2000,45,120,15999,2026-11-15,curated_public_listings,1
+Redmi,A3,Redmi A3 (3GB/64GB),3,64,5000,8,5,Helio G36,1,IPS LCD,4G,Yes,500,10,90,6299,2026-11-15,curated_public_listings,0
+Redmi,A3,Redmi A3 (4GB/128GB),4,128,5000,8,5,Helio G36,1,IPS LCD,4G,Yes,500,10,90,7499,2026-11-15,curated_public_listings,0
+Redmi,12C,Redmi 12C (4GB/64GB),4,64,5000,50,5,Helio G85,2,IPS LCD,4G,Yes,500,10,60,6499,2026-11-15,curated_public_listings,0
+Redmi,12C,Redmi 12C (6GB/128GB),6,128,5000,50,5,Helio G85,2,IPS LCD,4G,Yes,500,10,60,7999,2026-11-15,curated_public_listings,0
+Redmi,12,Redmi 12 (4GB/128GB),4,128,5000,50,8,Helio G88,2,IPS LCD,4G,Yes,550,18,90,8299,2026-11-15,curated_public_listings,0
+Redmi,12,Redmi 12 (8GB/128GB),8,128,5000,50,8,Helio G88,2,IPS LCD,4G,Yes,550,18,90,9499,2026-11-15,curated_public_listings,0
+Poco,C65,Poco C65 (4GB/128GB),4,128,5000,50,8,Helio G85,2,IPS LCD,4G,Yes,600,18,90,6999,2026-11-15,curated_public_listings,0
+Poco,C65,Poco C65 (6GB/128GB),6,128,5000,50,8,Helio G85,2,IPS LCD,4G,Yes,600,18,90,7999,2026-11-15,curated_public_listings,0
+Poco,C75 5G,Poco C75 5G (4GB/128GB),4,128,5160,13,5,Snapdragon 4s Gen 2,2,IPS LCD,5G,Yes,620,18,120,8499,2026-11-15,curated_public_listings,0
+Poco,C75 5G,Poco C75 5G (6GB/128GB),6,128,5160,13,5,Snapdragon 4s Gen 2,2,IPS LCD,5G,Yes,620,18,120,9499,2026-11-15,curated_public_listings,0
+Samsung,Galaxy M14 5G,Samsung Galaxy M14 5G (4GB/128GB),4,128,6000,50,13,Exynos 1330,2,IPS LCD,5G,Yes,450,25,90,9499,2026-11-15,curated_public_listings,0
+Samsung,Galaxy F14 5G,Samsung Galaxy F14 5G (4GB/128GB),4,128,6000,50,13,Exynos 1330,2,IPS LCD,5G,Yes,450,25,90,9499,2026-11-15,curated_public_listings,0
+Samsung,Galaxy F14 5G,Samsung Galaxy F14 5G (6GB/128GB),6,128,6000,50,13,Exynos 1330,2,IPS LCD,5G,Yes,450,25,90,10499,2026-11-15,curated_public_listings,1
+Redmi,Note 12,Redmi Note 12 (6GB/128GB),6,128,5000,48,13,Snapdragon 685,3,AMOLED,4G,Yes,1200,33,120,10999,2026-11-15,curated_public_listings,1
+Redmi,Note 12,Redmi Note 12 (8GB/128GB),8,128,5000,48,13,Snapdragon 685,3,AMOLED,4G,Yes,1200,33,120,11999,2026-11-15,curated_public_listings,1
+Samsung,Galaxy S23,Samsung Galaxy S23 (8GB/128GB),8,128,3900,50,12,Snapdragon 8 Gen 2,6,AMOLED,5G,Yes,1750,25,120,46999,2026-11-15,curated_public_listings,3
+Samsung,Galaxy S23,Samsung Galaxy S23 (8GB/256GB),8,256,3900,50,12,Snapdragon 8 Gen 2,6,AMOLED,5G,Yes,1750,25,120,49999,2026-11-15,curated_public_listings,3
+Realme,GT 6,Realme GT 6 (8GB/256GB),8,256,5500,50,32,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,6000,120,120,39999,2026-11-15,curated_public_listings,3
+Realme,GT 6,Realme GT 6 (16GB/512GB),16,512,5500,50,32,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,6000,120,120,45999,2026-11-15,curated_public_listings,3
+Google,Pixel 8,Google Pixel 8 (8GB/128GB),8,128,4575,50,10,Tensor G3,5,OLED,5G,No,2000,27,120,52999,2026-11-15,curated_public_listings,4
+Google,Pixel 8,Google Pixel 8 (8GB/256GB),8,256,4575,50,10,Tensor G3,5,OLED,5G,No,2000,27,120,58999,2026-11-15,curated_public_listings,4
+Google,Pixel 9 Pro XL,Google Pixel 9 Pro XL (16GB/128GB),16,128,5060,50,48,Tensor G4,5,OLED,5G,No,3000,37,120,104999,2026-11-15,curated_public_listings,5
+Google,Pixel 9 Pro XL,Google Pixel 9 Pro XL (16GB/256GB),16,256,5060,50,48,Tensor G4,5,OLED,5G,No,3000,37,120,114999,2026-11-15,curated_public_listings,5
+Poco,X6,Poco X6 (8GB/256GB),8,256,5000,64,16,Snapdragon 7s Gen 2,4,AMOLED,5G,Yes,1800,67,120,19499,2026-11-15,curated_public_listings,1
+Poco,X6,Poco X6 (12GB/512GB),12,512,5000,64,16,Snapdragon 7s Gen 2,4,AMOLED,5G,Yes,1800,67,120,22499,2026-11-15,curated_public_listings,2
+Poco,X6 Pro,Poco X6 Pro (8GB/256GB),8,256,5000,64,16,Dimensity 8300 Ultra,5,AMOLED,5G,Yes,1800,67,120,22499,2026-11-15,curated_public_listings,2
+Poco,X6 Pro,Poco X6 Pro (12GB/512GB),12,512,5000,64,16,Dimensity 8300 Ultra,5,AMOLED,5G,Yes,1800,67,120,25999,2026-11-15,curated_public_listings,2
+Poco,X7 Pro,Poco X7 Pro (8GB/256GB),8,256,6000,50,20,Dimensity 8400 Ultra,6,AMOLED,5G,Yes,3200,90,120,25499,2026-11-15,curated_public_listings,2
+Poco,X7 Pro,Poco X7 Pro (12GB/512GB),12,512,6000,50,20,Dimensity 8400 Ultra,6,AMOLED,5G,Yes,3200,90,120,28999,2026-11-15,curated_public_listings,2
+Poco,F6,Poco F6 (8GB/256GB),8,256,5000,50,20,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,2400,90,120,23999,2026-11-15,curated_public_listings,2
+Poco,F6,Poco F6 (12GB/512GB),12,512,5000,50,20,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,2400,90,120,27499,2026-11-15,curated_public_listings,2
+Poco,F7,Poco F7 (12GB/256GB),12,256,7550,50,20,Snapdragon 8s Gen 4,7,AMOLED,5G,Yes,3200,90,120,30999,2026-11-15,curated_public_listings,2
+Poco,F7,Poco F7 (12GB/512GB),12,512,7550,50,20,Snapdragon 8s Gen 4,7,AMOLED,5G,Yes,3200,90,120,33499,2026-11-15,curated_public_listings,2
+Redmi,Note 14 Pro 5G,Redmi Note 14 Pro 5G (8GB/128GB),8,128,5500,50,20,Dimensity 7300 Ultra,4,AMOLED,5G,Yes,3000,45,120,22999,2026-11-15,curated_public_listings,2
+Redmi,Note 14 Pro 5G,Redmi Note 14 Pro 5G (8GB/256GB),8,256,5500,50,20,Dimensity 7300 Ultra,4,AMOLED,5G,Yes,3000,45,120,24999,2026-11-15,curated_public_listings,2
+Redmi,Note 14 Pro+ 5G,Redmi Note 14 Pro+ 5G (8GB/256GB),8,256,6200,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,90,120,27999,2026-11-15,curated_public_listings,2
+Redmi,Note 14 Pro+ 5G,Redmi Note 14 Pro+ 5G (12GB/512GB),12,512,6200,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,90,120,31999,2026-11-15,curated_public_listings,2
+Realme,12 Pro+,Realme 12 Pro+ (8GB/256GB),8,256,5000,64,32,Snapdragon 7s Gen 2,4,AMOLED,5G,Yes,2000,67,120,26999,2026-11-15,curated_public_listings,2
+Realme,12 Pro+,Realme 12 Pro+ (12GB/256GB),12,256,5000,64,32,Snapdragon 7s Gen 2,4,AMOLED,5G,Yes,2000,67,120,28999,2026-11-15,curated_public_listings,2
+Realme,13 Pro+,Realme 13 Pro+ (8GB/256GB),8,256,5200,50,32,Snapdragon 7s Gen 2,4,AMOLED,5G,Yes,2000,80,120,28999,2026-11-15,curated_public_listings,2
+Realme,13 Pro+,Realme 13 Pro+ (12GB/512GB),12,512,5200,50,32,Snapdragon 7s Gen 2,4,AMOLED,5G,Yes,2000,80,120,31999,2026-11-15,curated_public_listings,2
+Realme,14 Pro+,Realme 14 Pro+ (8GB/256GB),8,256,6000,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,80,120,27999,2026-11-15,curated_public_listings,2
+Realme,14 Pro+,Realme 14 Pro+ (12GB/512GB),12,512,6000,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,80,120,30999,2026-11-15,curated_public_listings,2
+Realme,GT 6T,Realme GT 6T (8GB/256GB),8,256,5500,50,32,Snapdragon 7+ Gen 3,6,AMOLED,5G,Yes,6000,120,120,26999,2026-11-15,curated_public_listings,2
+Realme,GT 6T,Realme GT 6T (12GB/256GB),12,256,5500,50,32,Snapdragon 7+ Gen 3,6,AMOLED,5G,Yes,6000,120,120,29999,2026-11-15,curated_public_listings,2
+iQOO,Neo 9 Pro,iQOO Neo 9 Pro (8GB/256GB),8,256,5160,50,16,Snapdragon 8 Gen 2,6,AMOLED,5G,Yes,3000,120,144,27999,2026-11-15,curated_public_listings,2
+iQOO,Neo 9 Pro,iQOO Neo 9 Pro (12GB/256GB),12,256,5160,50,16,Snapdragon 8 Gen 2,6,AMOLED,5G,Yes,3000,120,144,29999,2026-11-15,curated_public_listings,2
+iQOO,Neo 10R,iQOO Neo 10R (8GB/256GB),8,256,6400,50,32,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,4500,80,120,25999,2026-11-15,curated_public_listings,2
+iQOO,Neo 10R,iQOO Neo 10R (12GB/256GB),12,256,6400,50,32,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,4500,80,120,28999,2026-11-15,curated_public_listings,2
+OnePlus,Nord CE4,OnePlus Nord CE4 (8GB/128GB),8,128,5500,50,16,Snapdragon 7 Gen 3,4,AMOLED,5G,Yes,2150,100,120,21999,2026-11-15,curated_public_listings,2
+OnePlus,Nord CE4,OnePlus Nord CE4 (8GB/256GB),8,256,5500,50,16,Snapdragon 7 Gen 3,4,AMOLED,5G,Yes,2150,100,120,23999,2026-11-15,curated_public_listings,2
+OnePlus,Nord 4,OnePlus Nord 4 (8GB/128GB),8,128,5500,50,16,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,2100,100,120,26499,2026-11-15,curated_public_listings,2
+OnePlus,Nord 4,OnePlus Nord 4 (12GB/256GB),12,256,5500,50,16,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,2100,100,120,29499,2026-11-15,curated_public_listings,2
+OnePlus,Nord 5,OnePlus Nord 5 (8GB/256GB),8,256,6800,50,32,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,1800,80,144,29999,2026-11-15,curated_public_listings,2
+OnePlus,Nord 5,OnePlus Nord 5 (12GB/256GB),12,256,6800,50,32,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,1800,80,144,32999,2026-11-15,curated_public_listings,2
+Nothing,Phone 2a,Nothing Phone 2a (8GB/128GB),8,128,5000,50,32,Dimensity 7200 Pro,4,AMOLED,5G,Yes,1300,45,120,19499,2026-11-15,curated_public_listings,1
+Nothing,Phone 2a,Nothing Phone 2a (12GB/256GB),12,256,5000,50,32,Dimensity 7200 Pro,4,AMOLED,5G,Yes,1300,45,120,22499,2026-11-15,curated_public_listings,2
+Nothing,Phone 3a,Nothing Phone 3a (8GB/128GB),8,128,5000,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,50,120,21999,2026-11-15,curated_public_listings,2
+Nothing,Phone 3a,Nothing Phone 3a (8GB/256GB),8,256,5000,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,50,120,23999,2026-11-15,curated_public_listings,2
+Nothing,Phone 3a Pro,Nothing Phone 3a Pro (8GB/128GB),8,128,5000,50,50,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,50,120,25999,2026-11-15,curated_public_listings,2
+Nothing,Phone 3a Pro,Nothing Phone 3a Pro (12GB/256GB),12,256,5000,50,50,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,3000,50,120,28999,2026-11-15,curated_public_listings,2
+Samsung,Galaxy A35 5G,Samsung Galaxy A35 5G (6GB/128GB),6,128,5000,50,13,Exynos 1380,3,AMOLED,5G,Yes,1000,25,120,20499,2026-11-15,curated_public_listings,2
+Samsung,Galaxy A35 5G,Samsung Galaxy A35 5G (8GB/256GB),8,256,5000,50,13,Exynos 1380,3,AMOLED,5G,Yes,1000,25,120,23499,2026-11-15,curated_public_listings,2
+Samsung,Galaxy A55 5G,Samsung Galaxy A55 5G (8GB/128GB),8,128,5000,50,32,Exynos 1480,4,AMOLED,5G,Yes,1000,25,120,24499,2026-11-15,curated_public_listings,2
+Samsung,Galaxy A55 5G,Samsung Galaxy A55 5G (8GB/256GB),8,256,5000,50,32,Exynos 1480,4,AMOLED,5G,Yes,1000,25,120,26499,2026-11-15,curated_public_listings,2
+Samsung,Galaxy A56 5G,Samsung Galaxy A56 5G (8GB/128GB),8,128,5000,50,12,Exynos 1580,4,AMOLED,5G,Yes,1200,45,120,34999,2026-11-15,curated_public_listings,2
+Samsung,Galaxy A56 5G,Samsung Galaxy A56 5G (12GB/256GB),12,256,5000,50,12,Exynos 1580,4,AMOLED,5G,Yes,1200,45,120,37999,2026-11-15,curated_public_listings,3
+Motorola,Edge 50 Fusion,Motorola Edge 50 Fusion (8GB/128GB),8,128,5000,50,32,Snapdragon 7s Gen 2,4,OLED,5G,Yes,1600,68,144,20999,2026-11-15,curated_public_listings,2
+Motorola,Edge 50 Fusion,Motorola Edge 50 Fusion (12GB/256GB),12,256,5000,50,32,Snapdragon 7s Gen 2,4,OLED,5G,Yes,1600,68,144,23499,2026-11-15,curated_public_listings,2
+Motorola,Edge 50 Pro,Motorola Edge 50 Pro (8GB/256GB),8,256,4500,50,32,Snapdragon 7 Gen 3,4,OLED,5G,Yes,2000,125,144,25499,2026-11-15,curated_public_listings,2
+Motorola,Edge 50 Pro,Motorola Edge 50 Pro (12GB/256GB),12,256,4500,50,32,Snapdragon 7 Gen 3,4,OLED,5G,Yes,2000,125,144,27999,2026-11-15,curated_public_listings,2
+Motorola,Edge 60 Pro,Motorola Edge 60 Pro (8GB/256GB),8,256,6000,50,50,Dimensity 8350 Extreme,5,OLED,5G,Yes,4500,90,120,29999,2026-11-15,curated_public_listings,2
+Motorola,Edge 60 Pro,Motorola Edge 60 Pro (12GB/512GB),12,512,6000,50,50,Dimensity 8350 Extreme,5,OLED,5G,Yes,4500,90,120,32999,2026-11-15,curated_public_listings,2
+Oppo,Reno 12,Oppo Reno 12 (8GB/256GB),8,256,5000,50,32,Dimensity 7300 Energy,4,AMOLED,5G,Yes,1200,80,120,26999,2026-11-15,curated_public_listings,2
+Oppo,Reno 12,Oppo Reno 12 (12GB/512GB),12,512,5000,50,32,Dimensity 7300 Energy,4,AMOLED,5G,Yes,1200,80,120,29999,2026-11-15,curated_public_listings,2
+Oppo,Reno 13,Oppo Reno 13 (8GB/256GB),8,256,5600,50,32,Dimensity 8350,5,AMOLED,5G,Yes,1200,80,120,29999,2026-11-15,curated_public_listings,2
+Oppo,Reno 13,Oppo Reno 13 (12GB/512GB),12,512,5600,50,32,Dimensity 8350,5,AMOLED,5G,Yes,1200,80,120,32999,2026-11-15,curated_public_listings,2
+Oppo,Reno 13 Pro,Oppo Reno 13 Pro (12GB/512GB),12,512,5800,50,50,Dimensity 8350,5,AMOLED,5G,Yes,1200,80,120,36999,2026-11-15,curated_public_listings,3
+Vivo,V40,Vivo V40 (8GB/128GB),8,128,5500,50,50,Snapdragon 7 Gen 3,4,AMOLED,5G,Yes,4500,80,120,31999,2026-11-15,curated_public_listings,2
+Vivo,V40,Vivo V40 (8GB/256GB),8,256,5500,50,50,Snapdragon 7 Gen 3,4,AMOLED,5G,Yes,4500,80,120,34999,2026-11-15,curated_public_listings,2
+Vivo,V50,Vivo V50 (8GB/128GB),8,128,6000,50,50,Snapdragon 7 Gen 3,4,AMOLED,5G,Yes,4500,90,120,32999,2026-11-15,curated_public_listings,2
+Vivo,V50,Vivo V50 (12GB/256GB),12,256,6000,50,50,Snapdragon 7 Gen 3,4,AMOLED,5G,Yes,4500,90,120,36999,2026-11-15,curated_public_listings,3
+iQOO,Z10,iQOO Z10 (8GB/128GB),8,128,7300,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,2000,90,120,21999,2026-11-15,curated_public_listings,2
+iQOO,Z10,iQOO Z10 (8GB/256GB),8,256,7300,50,32,Snapdragon 7s Gen 3,4,AMOLED,5G,Yes,2000,90,120,23999,2026-11-15,curated_public_listings,2
+iQOO,Z10 Turbo,iQOO Z10 Turbo (12GB/256GB),12,256,7000,50,32,Snapdragon 8s Gen 4,7,AMOLED,5G,Yes,3200,120,144,30999,2026-11-15,curated_public_listings,2
+Xiaomi,14 Civi,Xiaomi 14 Civi (8GB/256GB),8,256,4700,50,32,Snapdragon 8s Gen 3,6,OLED,5G,Yes,3000,67,120,35999,2026-11-15,curated_public_listings,3
+Xiaomi,14 Civi,Xiaomi 14 Civi (12GB/512GB),12,512,4700,50,32,Snapdragon 8s Gen 3,6,OLED,5G,Yes,3000,67,120,39999,2026-11-15,curated_public_listings,3
+Nothing,Phone 2,Nothing Phone 2 (8GB/128GB),8,128,4700,50,32,Snapdragon 8+ Gen 1,6,OLED,5G,Yes,1600,45,120,31999,2026-11-15,curated_public_listings,2
+Nothing,Phone 2,Nothing Phone 2 (12GB/512GB),12,512,4700,50,32,Snapdragon 8+ Gen 1,6,OLED,5G,Yes,1600,45,120,36999,2026-11-15,curated_public_listings,3
+Vivo,T4 Pro,Vivo T4 Pro (8GB/256GB),8,256,6500,50,50,Snapdragon 7s Gen 4,4,AMOLED,5G,Yes,4500,90,120,31499,2026-11-15,curated_public_listings,2
+Vivo,T4 Pro,Vivo T4 Pro (12GB/256GB),12,256,6500,50,50,Snapdragon 7s Gen 4,4,AMOLED,5G,Yes,4500,90,120,33999,2026-11-15,curated_public_listings,2
+Realme,GT 7,Realme GT 7 (12GB/256GB),12,256,7000,50,32,Dimensity 9400e,7,AMOLED,5G,Yes,6000,120,120,39999,2026-11-15,curated_public_listings,3
+Realme,GT 7,Realme GT 7 (12GB/512GB),12,512,7000,50,32,Dimensity 9400e,7,AMOLED,5G,Yes,6000,120,120,42999,2026-11-15,curated_public_listings,3
+OnePlus,13R,OnePlus 13R (12GB/256GB),12,256,6000,50,16,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,4500,80,120,39999,2026-11-15,curated_public_listings,3
+OnePlus,13R,OnePlus 13R (16GB/512GB),16,512,6000,50,16,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,4500,80,120,44999,2026-11-15,curated_public_listings,3
+Samsung,Galaxy S24 FE,Samsung Galaxy S24 FE (8GB/256GB),8,256,4700,50,10,Exynos 2400e,6,AMOLED,5G,Yes,1900,25,120,39999,2026-11-15,curated_public_listings,3
+Samsung,Galaxy S24 FE,Samsung Galaxy S24 FE (12GB/512GB),12,512,4700,50,10,Exynos 2400e,6,AMOLED,5G,Yes,1900,25,120,45999,2026-11-15,curated_public_listings,3
+Google,Pixel 8a,Google Pixel 8a (8GB/128GB),8,128,4492,64,13,Tensor G3,5,OLED,5G,No,2000,18,120,44999,2026-11-15,curated_public_listings,3
+Google,Pixel 8a,Google Pixel 8a (8GB/256GB),8,256,4492,64,13,Tensor G3,5,OLED,5G,No,2000,18,120,49999,2026-11-15,curated_public_listings,3
+Google,Pixel 9a,Google Pixel 9a (8GB/128GB),8,128,5100,48,13,Tensor G4,5,OLED,5G,No,2700,23,120,49999,2026-11-15,curated_public_listings,3
+Google,Pixel 9a,Google Pixel 9a (8GB/256GB),8,256,5100,48,13,Tensor G4,5,OLED,5G,No,2700,23,120,54999,2026-11-15,curated_public_listings,4
+Google,Pixel 9,Google Pixel 9 (12GB/128GB),12,128,4700,50,10,Tensor G4,5,OLED,5G,No,3000,27,120,69999,2026-11-15,curated_public_listings,4
+Google,Pixel 9,Google Pixel 9 (12GB/256GB),12,256,4700,50,10,Tensor G4,5,OLED,5G,No,3000,27,120,74999,2026-11-15,curated_public_listings,4
+Google,Pixel 9 Pro,Google Pixel 9 Pro (16GB/128GB),16,128,4700,50,48,Tensor G4,5,OLED,5G,No,3000,27,120,99999,2026-11-15,curated_public_listings,5
+Google,Pixel 9 Pro,Google Pixel 9 Pro (16GB/256GB),16,256,4700,50,48,Tensor G4,5,OLED,5G,No,3000,27,120,109999,2026-11-15,curated_public_listings,5
+Apple,iPhone 13,Apple iPhone 13 (4GB/128GB),4,128,3240,12,12,Apple A15 Bionic,4,OLED,5G,No,1200,20,60,41499,2026-11-15,curated_public_listings,3
+Apple,iPhone 13,Apple iPhone 13 (4GB/256GB),4,256,3240,12,12,Apple A15 Bionic,4,OLED,5G,No,1200,20,60,50499,2026-11-15,curated_public_listings,4
+Apple,iPhone 14,Apple iPhone 14 (6GB/128GB),6,128,3279,12,12,Apple A15 Bionic,5,OLED,5G,No,1200,20,60,49999,2026-11-15,curated_public_listings,3
+Apple,iPhone 14,Apple iPhone 14 (6GB/256GB),6,256,3279,12,12,Apple A15 Bionic,5,OLED,5G,No,1200,20,60,59999,2026-11-15,curated_public_listings,4
+Apple,iPhone 15,Apple iPhone 15 (6GB/128GB),6,128,3349,48,12,Apple A16 Bionic,5,OLED,5G,No,2000,20,60,57499,2026-11-15,curated_public_listings,4
+Apple,iPhone 15,Apple iPhone 15 (6GB/256GB),6,256,3349,48,12,Apple A16 Bionic,5,OLED,5G,No,2000,20,60,67499,2026-11-15,curated_public_listings,4
+Apple,iPhone 15 Pro,Apple iPhone 15 Pro (8GB/256GB),8,256,4441,48,12,Apple A17 Pro,6,OLED,5G,No,2000,20,120,84999,2026-11-15,curated_public_listings,5
+Apple,iPhone 15 Pro,Apple iPhone 15 Pro (8GB/512GB),8,512,4441,48,12,Apple A17 Pro,6,OLED,5G,No,2000,20,120,104999,2026-11-15,curated_public_listings,5
+Apple,iPhone 16,Apple iPhone 16 (8GB/128GB),8,128,3561,48,12,Apple A18,6,OLED,5G,No,2000,20,60,64999,2026-11-15,curated_public_listings,4
+Apple,iPhone 16,Apple iPhone 16 (8GB/256GB),8,256,3561,48,12,Apple A18,6,OLED,5G,No,2000,20,60,74999,2026-11-15,curated_public_listings,4
+Apple,iPhone 16e,Apple iPhone 16e (8GB/128GB),8,128,4005,48,12,Apple A18,6,OLED,5G,No,2000,20,60,52999,2026-11-15,curated_public_listings,4
+Apple,iPhone 16 Pro,Apple iPhone 16 Pro (8GB/128GB),8,128,3582,48,12,Apple A18 Pro,7,OLED,5G,No,2000,20,120,94999,2026-11-15,curated_public_listings,5
+Apple,iPhone 16 Pro,Apple iPhone 16 Pro (8GB/256GB),8,256,3582,48,12,Apple A18 Pro,7,OLED,5G,No,2000,20,120,104999,2026-11-15,curated_public_listings,5
+Apple,iPhone 16 Pro,Apple iPhone 16 Pro (8GB/512GB),8,512,3582,48,12,Apple A18 Pro,7,OLED,5G,No,2000,20,120,124999,2026-11-15,curated_public_listings,5
+Apple,iPhone 16 Pro Max,Apple iPhone 16 Pro Max (8GB/256GB),8,256,4685,48,12,Apple A18 Pro,7,OLED,5G,No,2000,20,120,114999,2026-11-15,curated_public_listings,5
+Apple,iPhone 16 Pro Max,Apple iPhone 16 Pro Max (8GB/512GB),8,512,4685,48,12,Apple A18 Pro,7,OLED,5G,No,2000,20,120,134999,2026-11-15,curated_public_listings,5
+Apple,iPhone 17,Apple iPhone 17 (8GB/128GB),8,128,3692,48,18,Apple A19,7,OLED,5G,No,3000,25,120,82900,2026-11-15,curated_public_listings,5
+Apple,iPhone 17,Apple iPhone 17 (8GB/256GB),8,256,3692,48,18,Apple A19,7,OLED,5G,No,3000,25,120,92900,2026-11-15,curated_public_listings,5
+Apple,iPhone 17 Pro,Apple iPhone 17 Pro (8GB/256GB),8,256,4252,48,18,Apple A19 Pro,8,OLED,5G,No,3000,30,120,134900,2026-11-15,curated_public_listings,5
+Apple,iPhone 17 Pro,Apple iPhone 17 Pro (8GB/512GB),8,512,4252,48,18,Apple A19 Pro,8,OLED,5G,No,3000,30,120,154900,2026-11-15,curated_public_listings,5
+Samsung,Galaxy S24,Samsung Galaxy S24 (8GB/256GB),8,256,4000,50,12,Exynos 2400,6,AMOLED,5G,Yes,2600,25,120,46999,2026-11-15,curated_public_listings,3
+Samsung,Galaxy S24,Samsung Galaxy S24 (8GB/512GB),8,512,4000,50,12,Exynos 2400,6,AMOLED,5G,Yes,2600,25,120,52999,2026-11-15,curated_public_listings,4
+Samsung,Galaxy S24+,Samsung Galaxy S24+ (12GB/256GB),12,256,4900,50,12,Exynos 2400,6,AMOLED,5G,Yes,2600,45,120,59999,2026-11-15,curated_public_listings,4
+Samsung,Galaxy S24+,Samsung Galaxy S24+ (12GB/512GB),12,512,4900,50,12,Exynos 2400,6,AMOLED,5G,Yes,2600,45,120,67999,2026-11-15,curated_public_listings,4
+Samsung,Galaxy S24 Ultra,Samsung Galaxy S24 Ultra (12GB/256GB),12,256,5000,200,12,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2600,45,120,89999,2026-11-15,curated_public_listings,5
+Samsung,Galaxy S24 Ultra,Samsung Galaxy S24 Ultra (12GB/512GB),12,512,5000,200,12,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2600,45,120,99999,2026-11-15,curated_public_listings,5
+Samsung,Galaxy S25,Samsung Galaxy S25 (8GB/256GB),8,256,4000,50,12,Snapdragon 8 Elite,8,AMOLED,5G,Yes,2600,25,120,69999,2026-11-15,curated_public_listings,4
+Samsung,Galaxy S25,Samsung Galaxy S25 (12GB/512GB),12,512,4000,50,12,Snapdragon 8 Elite,8,AMOLED,5G,Yes,2600,25,120,79999,2026-11-15,curated_public_listings,4
+Samsung,Galaxy S25+,Samsung Galaxy S25+ (12GB/256GB),12,256,4900,50,12,Snapdragon 8 Elite,8,AMOLED,5G,Yes,2600,45,120,79999,2026-11-15,curated_public_listings,4
+Samsung,Galaxy S25 Ultra,Samsung Galaxy S25 Ultra (12GB/256GB),12,256,5000,200,12,Snapdragon 8 Elite,8,AMOLED,5G,Yes,2600,45,120,116999,2026-11-15,curated_public_listings,5
+Samsung,Galaxy S25 Ultra,Samsung Galaxy S25 Ultra (16GB/512GB),16,512,5000,200,12,Snapdragon 8 Elite,8,AMOLED,5G,Yes,2600,45,120,130999,2026-11-15,curated_public_listings,5
+Samsung,Galaxy Z Flip6,Samsung Galaxy Z Flip6 (12GB/256GB),12,256,4000,50,10,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2600,25,120,74999,2026-11-15,curated_public_listings,4
+Samsung,Galaxy Z Flip6,Samsung Galaxy Z Flip6 (12GB/512GB),12,512,4000,50,10,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2600,25,120,84999,2026-11-15,curated_public_listings,5
+OnePlus,12R,OnePlus 12R (8GB/128GB),8,128,5500,50,16,Snapdragon 8 Gen 2,6,AMOLED,5G,Yes,4500,100,120,32999,2026-11-15,curated_public_listings,2
+OnePlus,12R,OnePlus 12R (16GB/256GB),16,256,5500,50,16,Snapdragon 8 Gen 2,6,AMOLED,5G,Yes,4500,100,120,38999,2026-11-15,curated_public_listings,3
+OnePlus,12,OnePlus 12 (12GB/256GB),12,256,5400,50,32,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,4500,100,120,52999,2026-11-15,curated_public_listings,4
+OnePlus,12,OnePlus 12 (16GB/512GB),16,512,5400,50,32,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,4500,100,120,59999,2026-11-15,curated_public_listings,4
+OnePlus,13,OnePlus 13 (12GB/256GB),12,256,6000,50,32,Snapdragon 8 Elite,8,AMOLED,5G,Yes,4500,100,120,64999,2026-11-15,curated_public_listings,4
+OnePlus,13,OnePlus 13 (16GB/512GB),16,512,6000,50,32,Snapdragon 8 Elite,8,AMOLED,5G,Yes,4500,100,120,74999,2026-11-15,curated_public_listings,4
+OnePlus,13s,OnePlus 13s (12GB/256GB),12,256,6265,50,32,Snapdragon 8 Elite,8,AMOLED,5G,Yes,1600,80,120,54999,2026-11-15,curated_public_listings,4
+OnePlus,13s,OnePlus 13s (16GB/512GB),16,512,6265,50,32,Snapdragon 8 Elite,8,AMOLED,5G,Yes,1600,80,120,59999,2026-11-15,curated_public_listings,4
+iQOO,13,iQOO 13 (12GB/256GB),12,256,6000,50,32,Snapdragon 8 Elite,8,AMOLED,5G,Yes,2000,120,144,54999,2026-11-15,curated_public_listings,4
+iQOO,13,iQOO 13 (16GB/512GB),16,512,6000,50,32,Snapdragon 8 Elite,8,AMOLED,5G,Yes,2000,120,144,63999,2026-11-15,curated_public_listings,4
+Xiaomi,15,Xiaomi 15 (12GB/256GB),12,256,5240,50,32,Snapdragon 8 Elite,8,OLED,5G,Yes,3200,90,120,64999,2026-11-15,curated_public_listings,4
+Xiaomi,15,Xiaomi 15 (12GB/512GB),12,512,5240,50,32,Snapdragon 8 Elite,8,OLED,5G,Yes,3200,90,120,69999,2026-11-15,curated_public_listings,4
+Xiaomi,14 Ultra,Xiaomi 14 Ultra (16GB/512GB),16,512,5000,50,32,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,3000,90,120,99999,2026-11-15,curated_public_listings,5
+Xiaomi,15 Ultra,Xiaomi 15 Ultra (16GB/512GB),16,512,5410,50,32,Snapdragon 8 Elite,8,AMOLED,5G,Yes,3200,90,120,109999,2026-11-15,curated_public_listings,5
+Vivo,X200,Vivo X200 (12GB/256GB),12,256,5800,50,32,Dimensity 9400,8,AMOLED,5G,Yes,4500,90,120,65999,2026-11-15,curated_public_listings,4
+Vivo,X200,Vivo X200 (16GB/512GB),16,512,5800,50,32,Dimensity 9400,8,AMOLED,5G,Yes,4500,90,120,71999,2026-11-15,curated_public_listings,4
+Vivo,X200 Pro,Vivo X200 Pro (16GB/512GB),16,512,6000,200,32,Dimensity 9400,8,AMOLED,5G,Yes,4500,90,120,94999,2026-11-15,curated_public_listings,5
+Oppo,Find X8,Oppo Find X8 (12GB/256GB),12,256,5630,50,32,Dimensity 9400,8,AMOLED,5G,Yes,4500,80,120,79999,2026-11-15,curated_public_listings,4
+Oppo,Find X8,Oppo Find X8 (16GB/512GB),16,512,5630,50,32,Dimensity 9400,8,AMOLED,5G,Yes,4500,80,120,89999,2026-11-15,curated_public_listings,5
+Oppo,Find X8 Pro,Oppo Find X8 Pro (16GB/512GB),16,512,5910,50,32,Dimensity 9400,8,AMOLED,5G,Yes,4500,80,120,94999,2026-11-15,curated_public_listings,5
+Nothing,Phone 3,Nothing Phone 3 (12GB/256GB),12,256,5500,50,50,Snapdragon 8s Gen 4,7,AMOLED,5G,Yes,3000,65,120,74999,2026-11-15,curated_public_listings,4
+Nothing,Phone 3,Nothing Phone 3 (16GB/512GB),16,512,5500,50,50,Snapdragon 8s Gen 4,7,AMOLED,5G,Yes,3000,65,120,84999,2026-11-15,curated_public_listings,5
+Samsung,Galaxy Z Fold6,Samsung Galaxy Z Fold6 (12GB/256GB),12,256,4400,50,10,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2600,25,120,129999,2026-11-15,curated_public_listings,5
+Samsung,Galaxy Z Fold6,Samsung Galaxy Z Fold6 (12GB/512GB),12,512,4400,50,10,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2600,25,120,139999,2026-11-15,curated_public_listings,5
+Honor,200 Pro,Honor 200 Pro (12GB/256GB),12,256,5200,50,50,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,4000,100,120,42999,2026-11-15,curated_public_listings,3
+Honor,200 Pro,Honor 200 Pro (12GB/512GB),12,512,5200,50,50,Snapdragon 8s Gen 3,6,AMOLED,5G,Yes,4000,100,120,46999,2026-11-15,curated_public_listings,3
+Asus,ROG Phone 8,Asus ROG Phone 8 (16GB/256GB),16,256,5500,50,32,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2500,65,120,72999,2026-11-15,curated_public_listings,4
+Asus,ROG Phone 8,Asus ROG Phone 8 (16GB/512GB),16,512,5500,50,32,Snapdragon 8 Gen 3,7,AMOLED,5G,Yes,2500,65,120,84999,2026-11-15,curated_public_listings,5

@@ -1,0 +1,112 @@
+{
+  "class_distribution": {
+    "Below ₹10,000": 21,
+    "₹10,000–₹19,999": 46,
+    "₹20,000–₹34,999": 61,
+    "₹35,000–₹49,999": 25,
+    "₹50,000–₹79,999": 34,
+    "₹80,000 and above": 29
+  },
+  "brand_distribution": {
+    "Apple": 20,
+    "Asus": 2,
+    "Google": 12,
+    "Honor": 2,
+    "Infinix": 1,
+    "Motorola": 14,
+    "Nothing": 14,
+    "OnePlus": 16,
+    "Oppo": 8,
+    "Poco": 18,
+    "Realme": 20,
+    "Redmi": 20,
+    "Samsung": 36,
+    "Vivo": 13,
+    "Xiaomi": 7,
+    "iQOO": 13
+  },
+  "avg_price_by_class": {
+    "Below ₹10,000": 8275.190476190477,
+    "₹10,000–₹19,999": 14140.304347826086,
+    "₹20,000–₹34,999": 27908.83606557377,
+    "₹35,000–₹49,999": 42979.0,
+    "₹50,000–₹79,999": 65131.35294117647,
+    "₹80,000 and above": 107364.6551724138
+  },
+  "ram_by_class": {
+    "Below ₹10,000": {
+      "mean_ram": 4.714285714285714,
+      "mean_battery": 5118.0952380952385,
+      "mean_tier": 1.8571428571428572,
+      "display_counts": {
+        "IPS LCD": 21
+      }
+    },
+    "₹10,000–₹19,999": {
+      "mean_ram": 7.130434782608695,
+      "mean_battery": 5205.217391304348,
+      "mean_tier": 2.9565217391304346,
+      "display_counts": {
+        "IPS LCD": 11,
+        "AMOLED": 33,
+        "OLED": 2
+      }
+    },
+    "₹20,000–₹34,999": {
+      "mean_ram": 9.540983606557377,
+      "mean_battery": 5600.327868852459,
+      "mean_tier": 4.672131147540983,
+      "display_counts": {
+        "AMOLED": 54,
+        "OLED": 7
+      }
+    },
+    "₹35,000–₹49,999": {
+      "mean_ram": 10.48,
+      "mean_battery": 5024.12,
+      "mean_tier": 5.72,
+      "display_counts": {
+        "AMOLED": 17,
+        "OLED": 8
+      }
+    },
+    "₹50,000–₹79,999": {
+      "mean_ram": 11.0,
+      "mean_battery": 4845.117647058823,
+      "mean_tier": 6.676470588235294,
+      "display_counts": {
+        "OLED": 14,
+        "AMOLED": 20
+      }
+    },
+    "₹80,000 and above": {
+      "mean_ram": 12.137931034482758,
+      "mean_battery": 4695.0344827586205,
+      "mean_tier": 6.931034482758621,
+      "display_counts": {
+        "OLED": 15,
+        "AMOLED": 14
+      }
+    }
+  },
+  "train_test_split": {
+    "train_rows": 158,
+    "test_rows": 58,
+    "train_class_counts": {
+      "0": 13,
+      "1": 35,
+      "2": 47,
+      "3": 14,
+      "4": 29,
+      "5": 20
+    },
+    "test_class_counts": {
+      "0": 8,
+      "1": 11,
+      "2": 14,
+      "3": 11,
+      "4": 5,
+      "5": 9
+    }
+  }
+}
