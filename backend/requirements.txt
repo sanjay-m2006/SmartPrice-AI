@@ -1,0 +1,12 @@
+# SmartPrice AI — backend requirements
+Flask>=3.0
+flask-cors>=4.0
+python-dotenv>=1.0
+PyMySQL>=1.1          # MySQL driver (production)
+APScheduler>=3.10     # scheduled synchronisation
+scikit-learn>=1.5     # model inference
+pandas>=2.2
+numpy>=1.26
+joblib>=1.3
+SHAP>=0.46            # prediction explanations
+requests>=2.31        # external integrations
